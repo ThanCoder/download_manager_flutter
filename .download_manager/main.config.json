@@ -1,0 +1,12 @@
+{
+ "customPath": "",
+ "forwardProxyUrl": "",
+ "browserForwardProxyUrl": "",
+ "proxyUrl": "",
+ "hostUrl": "",
+ "isUseCustomPath": false,
+ "isUseForwardProxy": false,
+ "isUseProxy": false,
+ "isDarkTheme": true,
+ "themeMode": "dark"
+}
